@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="You are cordially invited to the wedding of Layla Al-Hassan and Karim Al-Rashidi · مدعوّون لحضور حفل زفاف ليلى الحسن وكريم الرشيدي — June 14, 2026" />
+  <title>Layla & Karim — Wedding Invitation | دعوة زفاف</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     PAGE LOADER
+══════════════════════════════════════════ -->
+<div id="page-loader">
+  <span class="loader-name">Layla &amp; Karim</span>
+  <div class="loader-ring"></div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#hero" class="nav-logo">L &amp; K</a>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="#families"   data-i18n="nav.families">The Families</a></li>
+    <li><a href="#couple"     data-i18n="nav.couple">The Couple</a></li>
+    <li><a href="#countdown"  data-i18n="nav.countdown">Countdown</a></li>
+    <li><a href="#location"   data-i18n="nav.location">Location</a></li>
+    <li><a href="#rsvp"       data-i18n="nav.rsvp">RSVP</a></li>
+    <li><a href="#guestbook"  data-i18n="nav.guestbook">Wishes</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <button class="lang-toggle" id="lang-toggle" aria-label="Switch to Arabic">ع</button>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO SECTION
+══════════════════════════════════════════ -->
+<section id="hero" aria-label="Wedding invitation hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <canvas id="petals-canvas"></canvas>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow" data-i18n="hero.eyebrow">Wedding Invitation · دعوة زفاف</p>
+
+    <!-- Quranic verse - always in Arabic (sacred text) -->
+    <blockquote class="hero-quran arabic" dir="rtl" aria-label="Quranic verse">
+      وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا
+    </blockquote>
+    <p class="hero-quran-trans" data-i18n="hero.quranTrans">
+      "And of His signs is that He created for you mates from among yourselves" — Ar-Rum: 21
+    </p>
+
+    <div class="hero-names">
+      <span data-i18n="hero.brideName">Layla</span>
+      <span class="ampersand" data-i18n="hero.ampersand">&amp;</span>
+      <span data-i18n="hero.groomName">Karim</span>
+    </div>
+
+    <p class="hero-tagline" data-i18n="hero.tagline">Together Forever · إلى الأبد معاً</p>
+
+    <div class="hero-date-badge" data-i18n="hero.date">✦ &nbsp; June 14, 2026 &nbsp; ✦</div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span data-i18n="hero.scroll">scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FAMILIES SECTION
+══════════════════════════════════════════ -->
+<section id="families" aria-label="The families">
+  <div class="section-header reveal">
+    <p class="section-eyebrow" data-i18n="families.eyebrow">With the blessings of</p>
+    <h2 class="section-title"    data-i18n="families.title">The Families</h2>
+    <div class="divider"><span class="divider-icon">✦</span></div>
+    <p class="section-sub"       data-i18n="families.sub">Two families, one beautiful beginning</p>
+  </div>
+
+  <div class="families-grid">
+    <!-- Bride's Family -->
+    <div class="family-card reveal reveal-left delay-2">
+      <p class="family-role"   data-i18n="families.bride.role">Bride's Family</p>
+      <p class="family-parent" data-i18n="families.bride.parents">Mr. Ahmed Al-Hassan &amp;</p>
+      <p class="family-parent" data-i18n="families.bride.parents2">Mrs. Fatima Al-Hassan</p>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <h3 class="family-name"  data-i18n="families.bride.name">Layla</h3>
+    </div>
+
+    <!-- Center -->
+    <div class="families-center reveal delay-3">
+      <span class="families-and" data-i18n="families.center.and">&amp;</span>
+      <p class="families-invite"  data-i18n="families.center.invite">joyfully invite you</p>
+    </div>
+
+    <!-- Groom's Family -->
+    <div class="family-card reveal reveal-right delay-2">
+      <p class="family-role"   data-i18n="families.groom.role">Groom's Family</p>
+      <p class="family-parent" data-i18n="families.groom.parents">Mr. Omar Al-Rashidi &amp;</p>
+      <p class="family-parent" data-i18n="families.groom.parents2">Mrs. Nadia Al-Rashidi</p>
+      <div class="divider"><span class="divider-icon">✦</span></div>
+      <h3 class="family-name"  data-i18n="families.groom.name">Karim</h3>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     COUPLE SECTION
+══════════════════════════════════════════ -->
+<section id="couple" aria-label="Meet the couple">
+  <div class="section-header reveal">
+    <p class="section-eyebrow" data-i18n="couple.eyebrow">The Happy Couple</p>
+    <h2 class="section-title">
+      <span data-i18n="couple.titleBride">Layla</span>
+      <span class="title-amp" data-i18n="couple.titleAmp">&amp;</span>
+      <span data-i18n="couple.titleGroom">Karim</span>
+    </h2>
+    <div class="divider"><span class="divider-icon">✦</span></div>
+  </div>
+
+  <div class="couple-container">
+    <!-- Bride -->
+    <div class="couple-pair reveal">
+      <div class="couple-portrait">
+        <img src="assets/bride.jpeg" alt="Layla Al-Hassan — The Bride" loading="lazy" />
+        <div class="portrait-frame"></div>
+      </div>
+      <div class="couple-info">
+        <p class="role-label"  data-i18n="couple.bride.role">The Bride</p>
+        <h3>
+          <span data-i18n="couple.bride.name">Layla</span><br>
+          <em><span data-i18n="couple.bride.lastname">Al-Hassan</span></em>
+        </h3>
+        <p class="family-of"  data-i18n="couple.bride.family">Daughter of Ahmed &amp; Fatima Al-Hassan</p>
+        <p class="bio"        data-i18n="couple.bride.bio">A soul as graceful as her smile, Layla brings joy, warmth, and a love of art and literature to every room she enters. Today she begins her most beautiful chapter.</p>
+      </div>
+    </div>
+
+    <!-- Groom -->
+    <div class="couple-pair reveal">
+      <div class="couple-portrait">
+        <img src="assets/groom.jpeg" alt="Karim Al-Rashidi — The Groom" loading="lazy" />
+        <div class="portrait-frame"></div>
+      </div>
+      <div class="couple-info">
+        <p class="role-label"  data-i18n="couple.groom.role">The Groom</p>
+        <h3>
+          <span data-i18n="couple.groom.name">Karim</span><br>
+          <em><span data-i18n="couple.groom.lastname">Al-Rashidi</span></em>
+        </h3>
+        <p class="family-of"  data-i18n="couple.groom.family">Son of Omar &amp; Nadia Al-Rashidi</p>
+        <p class="bio"        data-i18n="couple.groom.bio">Kind-hearted and steadfast, Karim carries a quiet strength that complements Layla's spirit perfectly. With her by his side, he builds not just a home, but a lifelong love story.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     COUNTDOWN TIMER
+══════════════════════════════════════════ -->
+<section id="countdown" aria-label="Countdown to the wedding">
+  <p class="countdown-label reveal"   data-i18n="countdown.eyebrow">The Big Day Is Coming</p>
+  <h2 class="countdown-heading reveal delay-1" data-i18n="countdown.heading">Counting Every Moment…</h2>
+
+  <div class="timer-grid" role="timer" aria-live="polite" aria-label="Countdown timer">
+    <div class="timer-block reveal reveal-scale delay-1">
+      <div class="timer-number" id="cd-days">000</div>
+      <span class="timer-label" data-i18n="countdown.days">Days</span>
+    </div>
+    <span class="timer-separator" aria-hidden="true">:</span>
+    <div class="timer-block reveal reveal-scale delay-2">
+      <div class="timer-number" id="cd-hours">00</div>
+      <span class="timer-label" data-i18n="countdown.hours">Hours</span>
+    </div>
+    <span class="timer-separator" aria-hidden="true">:</span>
+    <div class="timer-block reveal reveal-scale delay-3">
+      <div class="timer-number" id="cd-minutes">00</div>
+      <span class="timer-label" data-i18n="countdown.minutes">Minutes</span>
+    </div>
+    <span class="timer-separator" aria-hidden="true">:</span>
+    <div class="timer-block reveal reveal-scale delay-4">
+      <div class="timer-number" id="cd-seconds">00</div>
+      <span class="timer-label" data-i18n="countdown.seconds">Seconds</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     LOCATION & VENUE
+══════════════════════════════════════════ -->
+<section id="location" aria-label="Location and venue">
+  <div class="section-header reveal">
+    <p class="section-eyebrow" data-i18n="location.eyebrow">You Are Invited</p>
+    <h2 class="section-title"  data-i18n="location.title">Location &amp; Venue</h2>
+    <div class="divider"><span class="divider-icon">✦</span></div>
+    <p class="section-sub"     data-i18n="location.sub">Join us at an evening you'll always remember</p>
+  </div>
+
+  <div class="venue-grid">
+    <!-- Details -->
+    <div class="venue-details reveal reveal-left">
+      <div class="venue-img">
+        <img src="assets/venue.jpeg" alt="The Grand Palace Ballroom venue interior" loading="lazy" />
+      </div>
+      <div class="venue-info-card">
+        <div class="venue-info-item">
+          <div class="venue-info-icon">🏛️</div>
+          <div class="venue-info-text">
+            <strong data-i18n="venue.name">The Grand Palace Ballroom</strong>
+            <span    data-i18n="venue.address">12 Nile Corniche Street, Garden City, Cairo, Egypt</span>
+          </div>
+        </div>
+        <div class="venue-info-item">
+          <div class="venue-info-icon">📅</div>
+          <div class="venue-info-text">
+            <strong data-i18n="venue.date">Sunday, June 14, 2026</strong>
+            <span    data-i18n="venue.time">Doors open at 7:00 PM · Ceremony at 8:00 PM</span>
+          </div>
+        </div>
+        <div class="venue-info-item">
+          <div class="venue-info-icon">🌹</div>
+          <div class="venue-info-text">
+            <strong data-i18n="venue.dresscode">Black Tie Optional</strong>
+            <span    data-i18n="venue.dresscodeSub">Dinner, dancing &amp; celebrations to follow the ceremony</span>
+          </div>
+        </div>
+        <div class="venue-info-item">
+          <div class="venue-info-icon">🚗</div>
+          <div class="venue-info-text">
+            <strong data-i18n="venue.parking">Complementary Valet Parking</strong>
+            <span    data-i18n="venue.parkingSub">Available at the main entrance on Nile Corniche</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-wrapper reveal reveal-right delay-2">
+      <iframe
+        id="venue-map"
+        title="Venue location on Google Maps"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.0!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145840c30b9c2b63%3A0xed44ff38e620398!2sGarden%20City%2C%20Cairo%2C%20Egypt!5e0!3m2!1sen!2seg!4v1700000000000!5m2!1sen!2seg">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     RSVP SECTION
+══════════════════════════════════════════ -->
+<section id="rsvp" aria-label="RSVP confirmation">
+  <div class="section-header reveal">
+    <p class="section-eyebrow" data-i18n="rsvp.eyebrow">Kindly Reply By May 1st, 2026</p>
+    <h2 class="section-title"  data-i18n="rsvp.title">Confirm Your Attendance</h2>
+    <div class="divider"><span class="divider-icon">✦</span></div>
+    <p class="section-sub"     data-i18n="rsvp.sub">Your presence is our greatest gift</p>
+  </div>
+
+  <div class="rsvp-card reveal reveal-scale delay-1">
+    <form id="rsvp-form" novalidate>
+      <div class="form-grid">
+        <!-- Name -->
+        <div class="form-group">
+          <label for="rsvp-name" data-i18n="rsvp.name.label">Full Name *</label>
+          <input type="text" id="rsvp-name" name="name"
+                 data-i18n-placeholder="rsvp.name.placeholder"
+                 placeholder="Your full name" required autocomplete="name" />
+        </div>
+        <!-- Phone -->
+        <div class="form-group">
+          <label for="rsvp-phone" data-i18n="rsvp.phone.label">Phone Number</label>
+          <input type="tel" id="rsvp-phone" name="phone"
+                 data-i18n-placeholder="rsvp.phone.placeholder"
+                 placeholder="+20 100 000 0000" autocomplete="tel" />
+        </div>
+        <!-- Attendance -->
+        <div class="form-group full">
+          <label data-i18n="rsvp.attend.label">Will you be attending? *</label>
+          <div class="attend-options">
+            <div class="attend-option">
+              <input type="radio" id="attend-yes" name="attending" value="yes" required />
+              <label for="attend-yes" data-i18n="rsvp.attend.yes">🎉 &nbsp; Joyfully Accept</label>
+            </div>
+            <div class="attend-option">
+              <input type="radio" id="attend-no" name="attending" value="no" />
+              <label for="attend-no" data-i18n="rsvp.attend.no">😔 &nbsp; Regretfully Decline</label>
+            </div>
+          </div>
+        </div>
+        <!-- Companions -->
+        <div class="form-group">
+          <label for="rsvp-companions" data-i18n="rsvp.companions.label">Number of Companions</label>
+          <select id="rsvp-companions" name="companions">
+            <option value="0" data-i18n="rsvp.companions.0">Just me</option>
+            <option value="1" data-i18n="rsvp.companions.1">+ 1 companion</option>
+            <option value="2" data-i18n="rsvp.companions.2">+ 2 companions</option>
+            <option value="3" data-i18n="rsvp.companions.3">+ 3 companions</option>
+            <option value="4" data-i18n="rsvp.companions.4">+ 4 companions</option>
+          </select>
+        </div>
+        <!-- Dietary -->
+        <div class="form-group">
+          <label for="rsvp-dietary" data-i18n="rsvp.dietary.label">Dietary Notes</label>
+          <input type="text" id="rsvp-dietary" name="dietary"
+                 data-i18n-placeholder="rsvp.dietary.placeholder"
+                 placeholder="Any dietary requirements?" />
+        </div>
+        <!-- Submit -->
+        <div class="form-group full">
+          <button type="submit" id="rsvp-submit" class="btn-submit">
+            <span data-i18n="rsvp.submit">Send RSVP ✦</span>
+          </button>
+          <div id="rsvp-feedback" class="form-feedback" role="alert"></div>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRIVATE GUESTBOOK
+══════════════════════════════════════════ -->
+<section id="guestbook" aria-label="Private guestbook">
+  <div class="section-header reveal">
+    <p class="section-eyebrow" data-i18n="guestbook.eyebrow">Leave Your Wishes</p>
+    <h2 class="section-title"  data-i18n="guestbook.title">A Message to the Couple</h2>
+    <div class="divider"><span class="divider-icon">✦</span></div>
+    <p class="section-sub"     data-i18n="guestbook.sub">Your words will be cherished forever</p>
+  </div>
+
+  <div class="guestbook-card reveal reveal-scale delay-1">
+    <!-- Privacy Notice -->
+    <div class="guestbook-notice">
+      <span class="notice-icon">🔒</span>
+      <p>
+        <strong data-i18n="guestbook.notice.title">Completely Private</strong>
+        <span   data-i18n="guestbook.notice.text">Your message will be sent directly and privately to Layla &amp; Karim only. It will not be displayed publicly on this page.</span>
+      </p>
+    </div>
+
+    <form id="guestbook-form" novalidate>
+      <div class="form-grid">
+        <div class="form-group full">
+          <label for="guest-name" data-i18n="guestbook.name.label">Your Name *</label>
+          <input type="text" id="guest-name" name="name"
+                 data-i18n-placeholder="guestbook.name.placeholder"
+                 placeholder="Your name" required autocomplete="name" />
+        </div>
+        <div class="form-group full">
+          <label for="guest-message" data-i18n="guestbook.msg.label">Your Congratulatory Message *</label>
+          <textarea id="guest-message" name="message" rows="5"
+            data-i18n-placeholder="guestbook.msg.placeholder"
+            placeholder="Write your warm wishes, blessings, or a personal message to the couple…"
+            required></textarea>
+        </div>
+        <div class="form-group full">
+          <button type="submit" id="guestbook-submit" class="btn-submit">
+            <span data-i18n="guestbook.submit">Send Private Message 💌</span>
+          </button>
+          <div id="guestbook-feedback" class="form-feedback" role="alert"></div>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer id="footer">
+  <p class="footer-names">
+    <span data-i18n="footer.brideName">Layla</span>
+    <span class="footer-amp" data-i18n="footer.amp">&amp;</span>
+    <span data-i18n="footer.groomName">Karim</span>
+  </p>
+  <p class="footer-date"  data-i18n="footer.date">June 14, 2026</p>
+  <div class="footer-divider"></div>
+  <p class="footer-thank" data-i18n="footer.quote">"The best of you are those who are best to their spouses."</p>
+  <p class="footer-copy"  data-i18n="footer.copy">Made with love for Layla Al-Hassan &amp; Karim Al-Rashidi · All rights reserved © 2026</p>
+</footer>
+
+<!-- ══════════════════════════════════════════
+     FLOATING AUDIO PLAYER
+══════════════════════════════════════════ -->
+<!-- TUTORIAL OVERLAY -->
+<div id="tutorial-overlay" aria-modal="true" role="dialog" aria-label="Site guide">
+  <div class="tut-backdrop"></div>
+  <div class="tut-card" id="tut-card">
+    <div class="tut-step-indicator" id="tut-steps"></div>
+    <div class="tut-icon" id="tut-icon">🌹</div>
+    <h2 class="tut-title" id="tut-title">Welcome</h2>
+    <p  class="tut-body"  id="tut-body">Loading…</p>
+    <div class="tut-actions">
+      <button class="tut-btn-skip"  id="tut-skip">Skip</button>
+      <button class="tut-btn-next"  id="tut-next">Next →</button>
+    </div>
+  </div>
+  <!-- Spotlight ring -->
+  <div class="tut-spotlight" id="tut-spotlight"></div>
+  <!-- Floating tooltip -->
+  <div class="tut-tooltip" id="tut-tooltip"></div>
+</div>
+
+<!-- FLOATING AUDIO PLAYER (YouTube IFrame API) -->
+<div id="audio-player" role="region" aria-label="Music player">
+  <button class="audio-btn" id="audio-toggle" aria-label="Play music" title="Play / Pause">
+    <span id="audio-icon">▶</span>
+  </button>
+  <div class="audio-info">
+    <span class="audio-title"  data-i18n="audio.title">أخيران</span>
+    <span class="audio-artist" data-i18n="audio.artist">محمود العسيلي</span>
+  </div>
+  <div class="audio-visualizer" aria-hidden="true">
+    <div class="audio-bar" style="height:4px"></div>
+    <div class="audio-bar" style="height:8px"></div>
+    <div class="audio-bar" style="height:6px"></div>
+    <div class="audio-bar" style="height:12px"></div>
+    <div class="audio-bar" style="height:5px"></div>
+  </div>
+  <div class="audio-volume">
+    <span class="audio-volume-icon">🔈</span>
+    <input type="range" id="audio-volume" min="0" max="1" step="0.05" value="0.5" aria-label="Volume" />
+    <span class="audio-volume-icon">🔊</span>
+  </div>
+  <!-- Hidden YouTube player -->
+  <div id="yt-player-container" style="display:none;width:0;height:0;overflow:hidden;position:absolute;">
+    <div id="yt-player"></div>
+  </div>
+</div>
+<!-- YouTube IFrame API -->
+<script src="https://www.youtube.com/iframe_api"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
